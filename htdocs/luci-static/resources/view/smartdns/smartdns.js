@@ -97,6 +97,8 @@ function validateSpeedCheck(section_id, value) {
 var statusStyles = {
 	working: ['green', _('Working'), _('Port %s answers')],
 	starting: ['blue', _('Starting'), _('SmartDNS is running and has not answered yet.')],
+	fallback: ['orange', _('dnsmasq has taken over'),
+		_('SmartDNS stopped answering, dnsmasq serves DNS again. SmartDNS is started again automatically.')],
 	silent: ['red', _('Not answering'),
 		_('Please check the system logs and check if the configuration is valid.')],
 	unchecked: ['gray', _('Running'), _('Bound to a device, the answer cannot be checked from here.')],
@@ -198,7 +200,8 @@ return view.extend({
 
 		// auto-conf-dnsmasq;
 		o = s.taboption("general", form.Flag, "auto_set_dnsmasq", _("Automatically Set dnsmasq"),
-			_("With port 53 SmartDNS replaces the DNS of dnsmasq, with another port it is the upstream of dnsmasq."));
+			_("With port 53 SmartDNS replaces the DNS of dnsmasq, with another port it is the upstream of dnsmasq. "
+				+ "When SmartDNS does not answer, dnsmasq is restored automatically."));
 		o.rmempty = false;
 		o.default = o.enabled;
 

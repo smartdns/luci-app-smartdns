@@ -5,7 +5,7 @@ msgstr "Content-Type: text/plain; charset=UTF-8"
 msgid "Loading..."
 msgstr ""
 
-#: log.js:82 smartdns.js:1246
+#: log.js:82 smartdns.js:1245
 msgid "Collecting data ..."
 msgstr ""
 
@@ -138,7 +138,7 @@ msgstr ""
 msgid "NFTset name format error, format: [#[4|6]:[family#table#set]]"
 msgstr ""
 
-#: smartdns.js:171 smartdns.js:1717
+#: smartdns.js:171 smartdns.js:1716
 msgid "URL format error, format: http:// or https://"
 msgstr ""
 
@@ -155,43 +155,43 @@ msgstr ""
 msgid "SmartDNS speed check mode."
 msgstr ""
 
-#: smartdns.js:211 smartdns.js:1111
+#: smartdns.js:211 smartdns.js:1110
 msgid "None"
 msgstr ""
 
-#: smartdns.js:217 smartdns.js:1128
+#: smartdns.js:217 smartdns.js:1127
 msgid "IPset Name"
 msgstr ""
 
-#: smartdns.js:217 smartdns.js:1128
+#: smartdns.js:217 smartdns.js:1127
 msgid "IPset name."
 msgstr ""
 
-#: smartdns.js:219 smartdns.js:1132
+#: smartdns.js:219 smartdns.js:1131
 msgid "NFTset Name"
 msgstr ""
 
-#: smartdns.js:219 smartdns.js:1132
+#: smartdns.js:219 smartdns.js:1131
 msgid "NFTset name, format: [#[4|6]:[family#table#set]]"
 msgstr ""
 
-#: smartdns.js:232 smartdns.js:799 smartdns.js:1387
+#: smartdns.js:232 smartdns.js:799 smartdns.js:1386
 msgid "Dual-stack IP Selection"
 msgstr ""
 
-#: smartdns.js:233 smartdns.js:800 smartdns.js:1388
+#: smartdns.js:233 smartdns.js:800 smartdns.js:1387
 msgid "Select the faster one of IPv4 and IPv6."
 msgstr ""
 
-#: smartdns.js:234 smartdns.js:372 smartdns.js:383 smartdns.js:387 smartdns.js:723 smartdns.js:739 smartdns.js:751 smartdns.js:1104 smartdns.js:1125 smartdns.js:1370 smartdns.js:1380 smartdns.js:1500 smartdns.js:1536 smartdns.js:1753 smartdns.js:1754 smartdns.js:1771 smartdns.js:1776 smartdns.js:1798 smartdns.js:1803
+#: smartdns.js:234 smartdns.js:372 smartdns.js:383 smartdns.js:387 smartdns.js:723 smartdns.js:739 smartdns.js:751 smartdns.js:1103 smartdns.js:1124 smartdns.js:1369 smartdns.js:1379 smartdns.js:1499 smartdns.js:1535 smartdns.js:1752 smartdns.js:1753 smartdns.js:1770 smartdns.js:1775 smartdns.js:1797 smartdns.js:1802
 msgid "Default"
 msgstr ""
 
-#: smartdns.js:235 smartdns.js:802 smartdns.js:1055
+#: smartdns.js:235 smartdns.js:802 smartdns.js:1054
 msgid "Yes"
 msgstr ""
 
-#: smartdns.js:236 smartdns.js:803 smartdns.js:1055
+#: smartdns.js:236 smartdns.js:803 smartdns.js:1054
 msgid "No"
 msgstr ""
 
@@ -203,23 +203,23 @@ msgstr ""
 msgid "Include other config files from /etc/smartdns/conf.d or custom path, they can be downloaded automatically on the Files and Proxy page."
 msgstr ""
 
-#: smartdns.js:337 smartdns.js:917 smartdns.js:926 smartdns.js:1310
+#: smartdns.js:337 smartdns.js:916 smartdns.js:925 smartdns.js:1309
 msgid "Upstream Servers"
 msgstr ""
 
-#: smartdns.js:340 smartdns.js:1269
+#: smartdns.js:340 smartdns.js:1268
 msgid "General Settings"
 msgstr ""
 
-#: smartdns.js:341 smartdns.js:1274
+#: smartdns.js:341 smartdns.js:1273
 msgid "Advanced Settings"
 msgstr ""
 
-#: smartdns.js:344 smartdns.js:817 smartdns.js:899 smartdns.js:906 smartdns.js:977 smartdns.js:1080 smartdns.js:1148 smartdns.js:1279 smartdns.js:1515
+#: smartdns.js:344 smartdns.js:817 smartdns.js:898 smartdns.js:905 smartdns.js:976 smartdns.js:1079 smartdns.js:1147 smartdns.js:1278 smartdns.js:1514
 msgid "Enable"
 msgstr ""
 
-#: smartdns.js:350 smartdns.js:818 smartdns.js:913 smartdns.js:982
+#: smartdns.js:350 smartdns.js:818 smartdns.js:912 smartdns.js:981
 msgid "Name"
 msgstr ""
 
@@ -259,7 +259,7 @@ msgstr ""
 msgid "Port"
 msgstr ""
 
-#: smartdns.js:382 smartdns.js:749 smartdns.js:1103 smartdns.js:1533
+#: smartdns.js:382 smartdns.js:749 smartdns.js:1102 smartdns.js:1532
 msgid "Server Group"
 msgstr ""
 
@@ -363,7 +363,7 @@ msgstr ""
 msgid "Only socks5 proxy support UDP, QUIC and HTTP3 server."
 msgstr ""
 
-#: smartdns.js:516 smartdns.js:1505 smartdns.js:1596
+#: smartdns.js:516 smartdns.js:1504 smartdns.js:1595
 msgid "Additional Server Args"
 msgstr ""
 
@@ -375,7 +375,7 @@ msgstr ""
 msgid "Domain"
 msgstr ""
 
-#: smartdns.js:549 smartdns.js:604 smartdns.js:1155 smartdns.js:1176
+#: smartdns.js:549 smartdns.js:604 smartdns.js:1154 smartdns.js:1175
 msgid "IP Addresses"
 msgstr ""
 
@@ -431,11 +431,11 @@ msgstr ""
 msgid "%d servers"
 msgstr ""
 
-#: smartdns.js:732 smartdns.js:1051
+#: smartdns.js:732 smartdns.js:1050
 msgid "No speed test"
 msgstr ""
 
-#: smartdns.js:734 smartdns.js:1051
+#: smartdns.js:734 smartdns.js:1050
 msgid "Speed test %s"
 msgstr ""
 
@@ -461,19 +461,19 @@ msgstr ""
 msgid "Follow global"
 msgstr ""
 
-#: smartdns.js:790 smartdns.js:797 smartdns.js:1402
+#: smartdns.js:790 smartdns.js:797 smartdns.js:1401
 msgid "Disable IPv6 Addresses"
 msgstr ""
 
-#: smartdns.js:792 smartdns.js:810 smartdns.js:1136 smartdns.js:1193
+#: smartdns.js:792 smartdns.js:810 smartdns.js:1135 smartdns.js:1192
 msgid "Additional Rule Flags"
 msgstr ""
 
-#: smartdns.js:793 smartdns.js:811 smartdns.js:1137
+#: smartdns.js:793 smartdns.js:811 smartdns.js:1136
 msgid "Additional flags for rules, see the help of domain-rule."
 msgstr ""
 
-#: smartdns.js:798 smartdns.js:1403
+#: smartdns.js:798 smartdns.js:1402
 msgid "Disable HTTPS Records"
 msgstr ""
 
@@ -492,989 +492,990 @@ msgstr ""
 #: smartdns.js:827
 msgid ""
 "Outside the list: the listed domains use the default settings, every other "
-"domain uses this group. Groups by device then have no effect."
+"domain uses this group."
 msgstr ""
 
-#: smartdns.js:830
+#: smartdns.js:829
 msgid "Domains in the list"
 msgstr ""
 
-#: smartdns.js:831
+#: smartdns.js:830
 msgid "Domains outside the list"
 msgstr ""
 
-#: smartdns.js:835
+#: smartdns.js:834
 msgid "Domains"
 msgstr ""
 
-#: smartdns.js:835 smartdns.js:1329
+#: smartdns.js:834 smartdns.js:1328
 msgid "One domain per line, subdomains are included."
 msgstr ""
 
-#: smartdns.js:846
+#: smartdns.js:845
 msgid "Invalid domain."
 msgstr ""
 
-#: smartdns.js:849 smartdns.js:932 smartdns.js:1087
+#: smartdns.js:848 smartdns.js:931 smartdns.js:1086
 msgid "Domain List File"
 msgstr ""
 
-#: smartdns.js:852
+#: smartdns.js:851
 msgid "Subscription URL"
 msgstr ""
 
-#: smartdns.js:853
+#: smartdns.js:852
 msgid "Updated at the update time on the Ad Blocking tab."
 msgstr ""
 
-#: smartdns.js:858
+#: smartdns.js:857
 msgid "Client Address"
 msgstr ""
 
-#: smartdns.js:859
+#: smartdns.js:858
 msgid "If a client address is specified, only that client will apply this rule. You can enter an IP address, such as 1.2.3.4, or a MAC address, such as aa:bb:cc:dd:ee:ff."
 msgstr ""
 
-#: smartdns.js:866
+#: smartdns.js:865
 msgid "Client address format error, please input IP address or MAC address."
 msgstr ""
 
-#: smartdns.js:869
+#: smartdns.js:868
 msgid "Client Address File"
 msgstr ""
 
-#: smartdns.js:870
+#: smartdns.js:869
 msgid "Upload client address file, same as Client Address function."
 msgstr ""
 
-#: smartdns.js:876
+#: smartdns.js:875
 msgid ""
 "Give some domains or devices their own upstream servers and settings. "
-"Everything else uses the default settings. When several groups match: of two"
-" groups with the same domain or device the lower one in the list wins, but a"
-" longer domain or a smaller subnet wins over a shorter or larger one; "
-"between a group by domain and a group by device the upper one wins."
+"Everything else uses the default settings. When several groups match: a "
+"group by device wins over a group by domain; of two groups with the same "
+"domain or device the lower one in the list wins, but a longer domain or a "
+"smaller subnet wins over a shorter or larger one. Block lists and fixed "
+"addresses do not apply to the devices of a group by device."
 msgstr ""
 
-#: smartdns.js:885
+#: smartdns.js:884
 msgid "Add Group"
 msgstr ""
 
-#: smartdns.js:894 smartdns.js:896 smartdns.js:1271
+#: smartdns.js:893 smartdns.js:895 smartdns.js:1270
 msgid "Resolution Groups"
 msgstr ""
 
-#: smartdns.js:894 smartdns.js:914
+#: smartdns.js:893 smartdns.js:913
 msgid "DNS Forwarding"
 msgstr ""
 
-#: smartdns.js:916 smartdns.js:925
+#: smartdns.js:915 smartdns.js:924
 msgid "Match"
 msgstr ""
 
-#: smartdns.js:918
+#: smartdns.js:917
 msgid "Settings"
 msgstr ""
 
-#: smartdns.js:927
+#: smartdns.js:926
 msgid "Resolution Options"
 msgstr ""
 
-#: smartdns.js:930
+#: smartdns.js:929
 msgid "Domain List"
 msgstr ""
 
-#: smartdns.js:931
+#: smartdns.js:930
 msgid "Configure forwarding domain name list."
 msgstr ""
 
-#: smartdns.js:933 smartdns.js:1088
+#: smartdns.js:932 smartdns.js:1087
 msgid "Upload domain list file, or configure automatic download on the Files and Proxy page."
 msgstr ""
 
-#: smartdns.js:935
+#: smartdns.js:934
 msgid "Blocking"
 msgstr ""
 
-#: smartdns.js:937
+#: smartdns.js:936
 msgid "Extra Block List File"
 msgstr ""
 
-#: smartdns.js:937
+#: smartdns.js:936
 msgid "Only for this group."
 msgstr ""
 
-#: smartdns.js:972
+#: smartdns.js:971
 msgid "Subscriptions"
 msgstr ""
 
-#: smartdns.js:973
+#: smartdns.js:972
 msgid ""
 "Domain lists, hosts files and AdGuard rules are recognised. Only rules for "
 "whole domains are used. Downloaded after saving and applying."
 msgstr ""
 
-#: smartdns.js:988 smartdns.js:1709
+#: smartdns.js:987 smartdns.js:1708
 msgid "URL"
 msgstr ""
 
-#: smartdns.js:1000
+#: smartdns.js:999
 msgid "Domain Count"
 msgstr ""
 
-#: smartdns.js:1003
+#: smartdns.js:1002
 msgid "Last Update"
 msgstr ""
 
-#: smartdns.js:1010
+#: smartdns.js:1009
 msgid "Update Lists"
 msgstr ""
 
-#: smartdns.js:1011
+#: smartdns.js:1010
 msgid "Update now"
 msgstr ""
 
-#: smartdns.js:1022
+#: smartdns.js:1021
 msgid "Enable Auto Update"
 msgstr ""
 
-#: smartdns.js:1022
+#: smartdns.js:1021
 msgid "Update automatically every day or every week."
 msgstr ""
 
-#: smartdns.js:1027
+#: smartdns.js:1026
 msgid "Update Time (Every Week)"
 msgstr ""
 
-#: smartdns.js:1029
+#: smartdns.js:1028
 msgid "Every Day"
 msgstr ""
 
-#: smartdns.js:1030
+#: smartdns.js:1029
 msgid "Every Sunday"
 msgstr ""
 
-#: smartdns.js:1030
+#: smartdns.js:1029
 msgid "Every Monday"
 msgstr ""
 
-#: smartdns.js:1030
+#: smartdns.js:1029
 msgid "Every Tuesday"
 msgstr ""
 
-#: smartdns.js:1030
+#: smartdns.js:1029
 msgid "Every Wednesday"
 msgstr ""
 
-#: smartdns.js:1030
+#: smartdns.js:1029
 msgid "Every Thursday"
 msgstr ""
 
-#: smartdns.js:1030
+#: smartdns.js:1029
 msgid "Every Friday"
 msgstr ""
 
-#: smartdns.js:1031
+#: smartdns.js:1030
 msgid "Every Saturday"
 msgstr ""
 
-#: smartdns.js:1037
+#: smartdns.js:1036
 msgid "Update Time (Every Day)"
 msgstr ""
 
-#: smartdns.js:1038
+#: smartdns.js:1037
 msgid "Used by the downloaded files, the subscriptions and the groups."
 msgstr ""
 
-#: smartdns.js:1053
+#: smartdns.js:1052
 msgid "Server Group %s"
 msgstr ""
 
-#: smartdns.js:1055
+#: smartdns.js:1054
 msgid "Dual-stack %s"
 msgstr ""
 
-#: smartdns.js:1077
+#: smartdns.js:1076
 msgid ""
 "Set blocking, speed test and other rules for a list of domains. For own "
 "upstream servers use a resolution group."
 msgstr ""
 
-#: smartdns.js:1085
+#: smartdns.js:1084
 msgid "Domain Rule Name"
 msgstr ""
 
-#: smartdns.js:1092
+#: smartdns.js:1091
 msgid "No file selected, the rule has no effect"
 msgstr ""
 
-#: smartdns.js:1095 smartdns.js:1160
+#: smartdns.js:1094 smartdns.js:1159
 msgid "Rules"
 msgstr ""
 
-#: smartdns.js:1098
+#: smartdns.js:1097
 msgid "Block %s"
 msgstr ""
 
-#: smartdns.js:1100 smartdns.js:1170
+#: smartdns.js:1099 smartdns.js:1169
 msgid "No action, the rule has no effect"
 msgstr ""
 
-#: smartdns.js:1103
+#: smartdns.js:1102
 msgid "DNS server group to use, such as office, home."
 msgstr ""
 
-#: smartdns.js:1110
+#: smartdns.js:1109
 msgid "Block domain"
 msgstr ""
 
-#: smartdns.js:1110
+#: smartdns.js:1109
 msgid "Block domain."
 msgstr ""
 
-#: smartdns.js:1144
+#: smartdns.js:1143
 msgid "IP Rule List"
 msgstr ""
 
-#: smartdns.js:1145
+#: smartdns.js:1144
 msgid "Set rules for specific IP addresses."
 msgstr ""
 
-#: smartdns.js:1153
+#: smartdns.js:1152
 msgid "IP Rule Name"
 msgstr ""
 
-#: smartdns.js:1158
+#: smartdns.js:1157
 msgid "No addresses, the rule has no effect"
 msgstr ""
 
-#: smartdns.js:1162 smartdns.js:1180
+#: smartdns.js:1161 smartdns.js:1179
 msgid "Whitelist IP"
 msgstr ""
 
-#: smartdns.js:1162 smartdns.js:1181
+#: smartdns.js:1161 smartdns.js:1180
 msgid "Blacklist IP"
 msgstr ""
 
-#: smartdns.js:1162 smartdns.js:1182
+#: smartdns.js:1161 smartdns.js:1181
 msgid "Ignore IP"
 msgstr ""
 
-#: smartdns.js:1163 smartdns.js:1183
+#: smartdns.js:1162 smartdns.js:1182
 msgid "Bogus nxdomain"
 msgstr ""
 
-#: smartdns.js:1168 smartdns.js:1189
+#: smartdns.js:1167 smartdns.js:1188
 msgid "IP alias"
 msgstr ""
 
-#: smartdns.js:1173
+#: smartdns.js:1172
 msgid "IP Set File"
 msgstr ""
 
-#: smartdns.js:1173
+#: smartdns.js:1172
 msgid "Upload IP set file."
 msgstr ""
 
-#: smartdns.js:1176
+#: smartdns.js:1175
 msgid "IP addresses, CIDR format."
 msgstr ""
 
-#: smartdns.js:1180
+#: smartdns.js:1179
 msgid "Whitelist IP Rule, Accept IP addresses within the range."
 msgstr ""
 
-#: smartdns.js:1181
+#: smartdns.js:1180
 msgid "Blacklist IP Rule, Decline IP addresses within the range."
 msgstr ""
 
-#: smartdns.js:1182
+#: smartdns.js:1181
 msgid "Do not use these IP addresses."
 msgstr ""
 
-#: smartdns.js:1183
+#: smartdns.js:1182
 msgid "Return SOA when the requested result contains a specified IP address."
 msgstr ""
 
-#: smartdns.js:1189
+#: smartdns.js:1188
 msgid "IP Address Mapping, Can be used for CDN acceleration with Anycast IP, such as Cloudflare's CDN."
 msgstr ""
 
-#: smartdns.js:1194
+#: smartdns.js:1193
 msgid "Additional flags for rules, see the help of ip-rule."
 msgstr ""
 
-#: smartdns.js:1215
+#: smartdns.js:1214
 msgid "SmartDNS"
 msgstr ""
 
-#: smartdns.js:1216
+#: smartdns.js:1215
 msgid "SmartDNS Server"
 msgstr ""
 
-#: smartdns.js:1217
+#: smartdns.js:1216
 msgid "SmartDNS is a local high-performance DNS server, supports finding fastest IP, supports ad filtering, and supports avoiding DNS poisoning."
 msgstr ""
 
-#: smartdns.js:1239
+#: smartdns.js:1238
 msgid "Updating ..."
 msgstr ""
 
-#: smartdns.js:1253
+#: smartdns.js:1252
 msgid "Open Web UI"
 msgstr ""
 
-#: smartdns.js:1260
+#: smartdns.js:1259
 msgid "Restart Service"
 msgstr ""
 
-#: smartdns.js:1270
+#: smartdns.js:1269
 msgid "Ad Blocking"
 msgstr ""
 
-#: smartdns.js:1272
+#: smartdns.js:1271
 msgid "Domain Rules"
 msgstr ""
 
-#: smartdns.js:1273
+#: smartdns.js:1272
 msgid "Resolution and Cache"
 msgstr ""
 
-#: smartdns.js:1279
+#: smartdns.js:1278
 msgid "Enable or disable the SmartDNS server."
 msgstr ""
 
-#: smartdns.js:1282 smartdns.js:1521
+#: smartdns.js:1281 smartdns.js:1520
 msgid "Local Port"
 msgstr ""
 
-#: smartdns.js:1283
+#: smartdns.js:1282
 msgid "SmartDNS local server port, SmartDNS will be automatically set as main DNS when the port is 53."
 msgstr ""
 
-#: smartdns.js:1289
+#: smartdns.js:1288
 msgid "Automatically Set dnsmasq"
 msgstr ""
 
-#: smartdns.js:1290
+#: smartdns.js:1289
 msgid ""
 "With port 53 SmartDNS replaces the DNS of dnsmasq, with another port it is "
 "the upstream of dnsmasq. When SmartDNS does not answer, dnsmasq is restored "
 "automatically."
 msgstr ""
 
-#: smartdns.js:1294
+#: smartdns.js:1293
 msgid "Enable Web UI"
 msgstr ""
 
-#: smartdns.js:1297
+#: smartdns.js:1296
 msgid "Web UI Port"
 msgstr ""
 
-#: smartdns.js:1303
+#: smartdns.js:1302
 msgid "Web UI Log Directory"
 msgstr ""
 
-#: smartdns.js:1304
+#: smartdns.js:1303
 msgid ""
 "Directory of the query log database, for example on a USB disk. Empty means "
 "/var/lib/smartdns, in RAM and lost at a reboot. Changing it starts an empty "
 "log in the new place."
 msgstr ""
 
-#: smartdns.js:1311
+#: smartdns.js:1310
 msgid ""
 "Upstream DNS servers. UDP, TCP, DoT, DoH, DoQ and DoH3 are supported. Please"
 " configure several servers."
 msgstr ""
 
-#: smartdns.js:1325
+#: smartdns.js:1324
 msgid "Own Lists"
 msgstr ""
 
-#: smartdns.js:1328
+#: smartdns.js:1327
 msgid "Blocked Domains"
 msgstr ""
 
-#: smartdns.js:1330
+#: smartdns.js:1329
 msgid "Blocked Domains File"
 msgstr ""
 
-#: smartdns.js:1330
+#: smartdns.js:1329
 msgid "Upload domain list file."
 msgstr ""
 
-#: smartdns.js:1331
+#: smartdns.js:1330
 msgid "Allowed Domains"
 msgstr ""
 
-#: smartdns.js:1332
+#: smartdns.js:1331
 msgid ""
 "Never blocked by the subscriptions and lists above, with their subdomains."
 msgstr ""
 
-#: smartdns.js:1345
+#: smartdns.js:1344
 msgid "Fixed Addresses"
 msgstr ""
 
-#: smartdns.js:1345
+#: smartdns.js:1344
 msgid ""
 "Domains that always resolve to the given addresses, such as a NAS at home. "
 "Subdomains are included."
 msgstr ""
 
-#: smartdns.js:1346
+#: smartdns.js:1345
 msgid "Rule List"
 msgstr ""
 
-#: smartdns.js:1353
+#: smartdns.js:1352
 msgid "Speed Test"
 msgstr ""
 
-#: smartdns.js:1355
+#: smartdns.js:1354
 msgid "Test speed and choose the fastest IP"
 msgstr ""
 
-#: smartdns.js:1356
+#: smartdns.js:1355
 msgid "Off: the result of the upstream server is returned as it is."
 msgstr ""
 
-#: smartdns.js:1378
+#: smartdns.js:1377
 msgid "Response Mode"
 msgstr ""
 
-#: smartdns.js:1379
+#: smartdns.js:1378
 msgid "SmartDNS response mode, First Ping: return the first ping IP, Fastest IP: return the fastest IP, Fastest Response: return the fastest DNS response."
 msgstr ""
 
-#: smartdns.js:1381
+#: smartdns.js:1380
 msgid "First Ping"
 msgstr ""
 
-#: smartdns.js:1382
+#: smartdns.js:1381
 msgid "Fastest IP"
 msgstr ""
 
-#: smartdns.js:1383
+#: smartdns.js:1382
 msgid "Fastest Response"
 msgstr ""
 
-#: smartdns.js:1391
+#: smartdns.js:1390
 msgid "Cache"
 msgstr ""
 
-#: smartdns.js:1394
+#: smartdns.js:1393
 msgid "Cache Size"
 msgstr ""
 
-#: smartdns.js:1394
+#: smartdns.js:1393
 msgid "DNS cache size, 0 disables the cache."
 msgstr ""
 
-#: smartdns.js:1395
+#: smartdns.js:1394
 msgid "Cache Persist"
 msgstr ""
 
-#: smartdns.js:1395
+#: smartdns.js:1394
 msgid "Write cache to disk on exit and load on startup."
 msgstr ""
 
-#: smartdns.js:1396
+#: smartdns.js:1395
 msgid "Serve Expired"
 msgstr ""
 
-#: smartdns.js:1397
+#: smartdns.js:1396
 msgid "Attempts to serve old responses from cache with a TTL of 0 in the response without waiting for the actual resolution to finish."
 msgstr ""
 
-#: smartdns.js:1398
+#: smartdns.js:1397
 msgid "Domain Prefetch"
 msgstr ""
 
-#: smartdns.js:1399
+#: smartdns.js:1398
 msgid "Enable domain prefetch, accelerate domain response speed."
 msgstr ""
 
-#: smartdns.js:1401
+#: smartdns.js:1400
 msgid "Record Types"
 msgstr ""
 
-#: smartdns.js:1406
+#: smartdns.js:1405
 msgid "Domain TTL"
 msgstr ""
 
-#: smartdns.js:1406
+#: smartdns.js:1405
 msgid "TTL for all domain results."
 msgstr ""
 
-#: smartdns.js:1407
+#: smartdns.js:1406
 msgid "Domain TTL Min"
 msgstr ""
 
-#: smartdns.js:1407
+#: smartdns.js:1406
 msgid "Minimum TTL for all domain results."
 msgstr ""
 
-#: smartdns.js:1409
+#: smartdns.js:1408
 msgid "Domain TTL Max"
 msgstr ""
 
-#: smartdns.js:1409
+#: smartdns.js:1408
 msgid "Maximum TTL for all domain results."
 msgstr ""
 
-#: smartdns.js:1410
+#: smartdns.js:1409
 msgid "Reply Domain TTL Max"
 msgstr ""
 
-#: smartdns.js:1410
+#: smartdns.js:1409
 msgid "Maximum TTL in replies to clients."
 msgstr ""
 
-#: smartdns.js:1419
+#: smartdns.js:1418
 msgid "Listening Services"
 msgstr ""
 
-#: smartdns.js:1420
+#: smartdns.js:1419
 msgid "Second Server Settings"
 msgstr ""
 
-#: smartdns.js:1421
+#: smartdns.js:1420
 msgid "Local Names"
 msgstr ""
 
-#: smartdns.js:1422
+#: smartdns.js:1421
 msgid "IP Rules"
 msgstr ""
 
-#: smartdns.js:1423
+#: smartdns.js:1422
 msgid "IPset / NFTset"
 msgstr ""
 
-#: smartdns.js:1424
+#: smartdns.js:1423
 msgid "Files and Proxy"
 msgstr ""
 
-#: smartdns.js:1424
+#: smartdns.js:1423
 msgid "Download domain list files for domain-rule and include config files, please refresh the page after download to take effect."
 msgstr ""
 
-#: smartdns.js:1425
+#: smartdns.js:1424
 msgid "Logs"
 msgstr ""
 
-#: smartdns.js:1426
+#: smartdns.js:1425
 msgid "Custom Settings"
 msgstr ""
 
-#: smartdns.js:1426
+#: smartdns.js:1425
 msgid "SmartDNS custom settings, see the configuration guide for the options."
 msgstr ""
 
-#: smartdns.js:1430
+#: smartdns.js:1429
 msgid "Server Name"
 msgstr ""
 
-#: smartdns.js:1430
+#: smartdns.js:1429
 msgid "SmartDNS server name."
 msgstr ""
 
-#: smartdns.js:1436 smartdns.js:1528
+#: smartdns.js:1435 smartdns.js:1527
 msgid "TCP Server"
 msgstr ""
 
-#: smartdns.js:1436 smartdns.js:1528
+#: smartdns.js:1435 smartdns.js:1527
 msgid "Enable the TCP DNS server."
 msgstr ""
 
-#: smartdns.js:1441
+#: smartdns.js:1440
 msgid "IPv6 Server"
 msgstr ""
 
-#: smartdns.js:1441
+#: smartdns.js:1440
 msgid "Enable the IPv6 DNS server."
 msgstr ""
 
-#: smartdns.js:1446
+#: smartdns.js:1445
 msgid "DoT Server"
 msgstr ""
 
-#: smartdns.js:1446
+#: smartdns.js:1445
 msgid "Enable the DoT DNS server."
 msgstr ""
 
-#: smartdns.js:1450
+#: smartdns.js:1449
 msgid "DoT Server Port"
 msgstr ""
 
-#: smartdns.js:1450
+#: smartdns.js:1449
 msgid "SmartDNS DoT server port."
 msgstr ""
 
-#: smartdns.js:1458
+#: smartdns.js:1457
 msgid "DoH Server"
 msgstr ""
 
-#: smartdns.js:1458
+#: smartdns.js:1457
 msgid "Enable the DoH DNS server."
 msgstr ""
 
-#: smartdns.js:1462
+#: smartdns.js:1461
 msgid "DoH Server Port"
 msgstr ""
 
-#: smartdns.js:1462
+#: smartdns.js:1461
 msgid "SmartDNS DoH server port."
 msgstr ""
 
-#: smartdns.js:1469
+#: smartdns.js:1468
 msgid "DDR"
 msgstr ""
 
-#: smartdns.js:1469
+#: smartdns.js:1468
 msgid "Enable Discovery of Designated Resolvers for enabled local DNS services."
 msgstr ""
 
-#: smartdns.js:1473
+#: smartdns.js:1472
 msgid "Server Cert"
 msgstr ""
 
-#: smartdns.js:1473
+#: smartdns.js:1472
 msgid "Server certificate file path."
 msgstr ""
 
-#: smartdns.js:1480
+#: smartdns.js:1479
 msgid "Server Cert Key"
 msgstr ""
 
-#: smartdns.js:1480
+#: smartdns.js:1479
 msgid "Server certificate key file path."
 msgstr ""
 
-#: smartdns.js:1487
+#: smartdns.js:1486
 msgid "Server Cert Key Pass"
 msgstr ""
 
-#: smartdns.js:1487
+#: smartdns.js:1486
 msgid "Server certificate key file password."
 msgstr ""
 
-#: smartdns.js:1494
+#: smartdns.js:1493
 msgid "Bind Device"
 msgstr ""
 
-#: smartdns.js:1494
+#: smartdns.js:1493
 msgid "Listen only on the specified interfaces."
 msgstr ""
 
-#: smartdns.js:1499
+#: smartdns.js:1498
 msgid "Bind Device Name"
 msgstr ""
 
-#: smartdns.js:1499
+#: smartdns.js:1498
 msgid "Name of the device to listen on."
 msgstr ""
 
-#: smartdns.js:1506 smartdns.js:1597
+#: smartdns.js:1505 smartdns.js:1596
 msgid "Additional server args, refer to the help description of the bind option."
 msgstr ""
 
-#: smartdns.js:1516
+#: smartdns.js:1515
 msgid "Enable or disable second DNS server."
 msgstr ""
 
-#: smartdns.js:1521
+#: smartdns.js:1520
 msgid "SmartDNS local server port."
 msgstr ""
 
-#: smartdns.js:1534
+#: smartdns.js:1533
 msgid "Query through a specific DNS server group, such as office, home."
 msgstr ""
 
-#: smartdns.js:1540
+#: smartdns.js:1539
 msgid "Skip Speed Check"
 msgstr ""
 
-#: smartdns.js:1541
+#: smartdns.js:1540
 msgid "Do not check speed."
 msgstr ""
 
-#: smartdns.js:1546
+#: smartdns.js:1545
 msgid "Skip Address Rules"
 msgstr ""
 
-#: smartdns.js:1547
+#: smartdns.js:1546
 msgid "Skip address rules."
 msgstr ""
 
-#: smartdns.js:1552
+#: smartdns.js:1551
 msgid "Skip Nameserver Rules"
 msgstr ""
 
-#: smartdns.js:1553
+#: smartdns.js:1552
 msgid "Skip nameserver rules."
 msgstr ""
 
-#: smartdns.js:1558
+#: smartdns.js:1557
 msgid "Skip IPset Rules"
 msgstr ""
 
-#: smartdns.js:1559
+#: smartdns.js:1558
 msgid "Skip IPset rules."
 msgstr ""
 
-#: smartdns.js:1564
+#: smartdns.js:1563
 msgid "Skip Address SOA Rules"
 msgstr ""
 
-#: smartdns.js:1565
+#: smartdns.js:1564
 msgid "Skip address SOA rules."
 msgstr ""
 
-#: smartdns.js:1569
+#: smartdns.js:1568
 msgid "Skip Dual-stack Selection"
 msgstr ""
 
-#: smartdns.js:1570
+#: smartdns.js:1569
 msgid "Skip dual-stack selection."
 msgstr ""
 
-#: smartdns.js:1575
+#: smartdns.js:1574
 msgid "Skip Cache"
 msgstr ""
 
-#: smartdns.js:1575
+#: smartdns.js:1574
 msgid "Skip cache."
 msgstr ""
 
-#: smartdns.js:1580
+#: smartdns.js:1579
 msgid "Force AAAA SOA"
 msgstr ""
 
-#: smartdns.js:1580
+#: smartdns.js:1579
 msgid "Force AAAA SOA."
 msgstr ""
 
-#: smartdns.js:1585
+#: smartdns.js:1584
 msgid "Force HTTPS SOA"
 msgstr ""
 
-#: smartdns.js:1585
+#: smartdns.js:1584
 msgid "Force HTTPS SOA."
 msgstr ""
 
-#: smartdns.js:1589
+#: smartdns.js:1588
 msgid "Skip IP Alias"
 msgstr ""
 
-#: smartdns.js:1609
+#: smartdns.js:1608
 msgid "Resolve Local Hostnames"
 msgstr ""
 
-#: smartdns.js:1609
+#: smartdns.js:1608
 msgid "Resolve local hostnames by reading dnsmasq or odhcpd lease files."
 msgstr ""
 
-#: smartdns.js:1614
+#: smartdns.js:1613
 msgid "mDNS Lookup"
 msgstr ""
 
-#: smartdns.js:1614
+#: smartdns.js:1613
 msgid "Resolve local network hostnames via mDNS."
 msgstr ""
 
-#: smartdns.js:1619
+#: smartdns.js:1618
 msgid "Hosts File"
 msgstr ""
 
-#: smartdns.js:1619
+#: smartdns.js:1618
 msgid "Include hosts file."
 msgstr ""
 
-#: smartdns.js:1636
+#: smartdns.js:1635
 msgid "DNS64"
 msgstr ""
 
-#: smartdns.js:1643
+#: smartdns.js:1642
 msgid "IP Blacklist"
 msgstr ""
 
-#: smartdns.js:1644
+#: smartdns.js:1643
 msgid "Configure IP blacklists that will be filtered from the results of specific DNS server."
 msgstr ""
 
-#: smartdns.js:1650
+#: smartdns.js:1649
 msgid "No Speed IPset Name"
 msgstr ""
 
-#: smartdns.js:1651
+#: smartdns.js:1650
 msgid "IPset name, the domain result is added to this IPset when the speed check fails."
 msgstr ""
 
-#: smartdns.js:1655
+#: smartdns.js:1654
 msgid "No Speed NFTset Name"
 msgstr ""
 
-#: smartdns.js:1656
+#: smartdns.js:1655
 msgid "NFTset name, the domain result is added to this NFTset when the speed check fails, format: [#[4|6]:[family#table#set]]"
 msgstr ""
 
-#: smartdns.js:1662
+#: smartdns.js:1661
 msgid "Upload Config File"
 msgstr ""
 
-#: smartdns.js:1663
+#: smartdns.js:1662
 msgid "Upload SmartDNS config file to /etc/smartdns/conf.d"
 msgstr ""
 
-#: smartdns.js:1669
+#: smartdns.js:1668
 msgid "Upload Domain List File"
 msgstr ""
 
-#: smartdns.js:1670
+#: smartdns.js:1669
 msgid "Upload domain list file to /etc/smartdns/domain-set"
 msgstr ""
 
-#: smartdns.js:1676
+#: smartdns.js:1675
 msgid "Upload Other File"
 msgstr ""
 
-#: smartdns.js:1682
+#: smartdns.js:1681
 msgid "Update Files"
 msgstr ""
 
-#: smartdns.js:1691
+#: smartdns.js:1690
 msgid "Update"
 msgstr ""
 
-#: smartdns.js:1696
+#: smartdns.js:1695
 msgid "Download Files"
 msgstr ""
 
-#: smartdns.js:1697
+#: smartdns.js:1696
 msgid "List of files to download."
 msgstr ""
 
-#: smartdns.js:1705
+#: smartdns.js:1704
 msgid "File Name"
 msgstr ""
 
-#: smartdns.js:1723
+#: smartdns.js:1722
 msgid "File Type"
 msgstr ""
 
-#: smartdns.js:1724
+#: smartdns.js:1723
 msgid "Domain list (/etc/smartdns/domain-set)"
 msgstr ""
 
-#: smartdns.js:1725
+#: smartdns.js:1724
 msgid "SmartDNS config (/etc/smartdns/conf.d)"
 msgstr ""
 
-#: smartdns.js:1726
+#: smartdns.js:1725
 msgid "IP set file (/etc/smartdns/ip-set)"
 msgstr ""
 
-#: smartdns.js:1727
+#: smartdns.js:1726
 msgid "Other file (/etc/smartdns/download)"
 msgstr ""
 
-#: smartdns.js:1731
+#: smartdns.js:1730
 msgid "Description"
 msgstr ""
 
-#: smartdns.js:1736
+#: smartdns.js:1735
 msgid "Proxy Server"
 msgstr ""
 
-#: smartdns.js:1736
+#: smartdns.js:1735
 msgid "Proxy Server URL, format: [socks5|http]://user:pass@ip:port."
 msgstr ""
 
-#: smartdns.js:1744
+#: smartdns.js:1743
 msgid "Proxy server URL format error, format: [socks5|http]://user:pass@ip:port."
 msgstr ""
 
-#: smartdns.js:1751
+#: smartdns.js:1750
 msgid "Log Level"
 msgstr ""
 
-#: smartdns.js:1763
+#: smartdns.js:1762
 msgid "Log Output Mode"
 msgstr ""
 
-#: smartdns.js:1766 smartdns.js:1792
+#: smartdns.js:1765 smartdns.js:1791
 msgid "file"
 msgstr ""
 
-#: smartdns.js:1767 smartdns.js:1793
+#: smartdns.js:1766 smartdns.js:1792
 msgid "syslog"
 msgstr ""
 
-#: smartdns.js:1769
+#: smartdns.js:1768
 msgid "Log Size"
 msgstr ""
 
-#: smartdns.js:1774
+#: smartdns.js:1773
 msgid "Log Number"
 msgstr ""
 
-#: smartdns.js:1779
+#: smartdns.js:1778
 msgid "Log File"
 msgstr ""
 
-#: smartdns.js:1784
+#: smartdns.js:1783
 msgid "Enable Audit Log"
 msgstr ""
 
-#: smartdns.js:1789
+#: smartdns.js:1788
 msgid "Audit Log Output Mode"
 msgstr ""
 
-#: smartdns.js:1796
+#: smartdns.js:1795
 msgid "Audit Log Size"
 msgstr ""
 
-#: smartdns.js:1801
+#: smartdns.js:1800
 msgid "Audit Log Number"
 msgstr ""
 
-#: smartdns.js:1806
+#: smartdns.js:1805
 msgid "Audit Log File"
 msgstr ""
 
-#: smartdns.js:1811
+#: smartdns.js:1810
 msgid "Generate Coredump"
 msgstr ""
 
-#: smartdns.js:1812
+#: smartdns.js:1811
 msgid "Generate a coredump file when SmartDNS crashes, located at /tmp/smartdns.xxx.core."
 msgstr ""
 
-#: smartdns.js:1821
+#: smartdns.js:1820
 msgid "Technical Support"
 msgstr ""
 
-#: smartdns.js:1822
+#: smartdns.js:1821
 msgid "If you like this software, please buy me a cup of coffee."
 msgstr ""
 
-#: smartdns.js:1826
+#: smartdns.js:1825
 msgid "SmartDNS Official Website"
 msgstr ""
 
-#: smartdns.js:1827
+#: smartdns.js:1826
 msgid "Open Website"
 msgstr ""
 
-#: smartdns.js:1834 smartdns.js:1835
+#: smartdns.js:1833 smartdns.js:1834
 msgid "Report bugs"
 msgstr ""
 
-#: smartdns.js:1842
+#: smartdns.js:1841
 msgid "Donate to SmartDNS"
 msgstr ""
 
-#: smartdns.js:1843
+#: smartdns.js:1842
 msgid "Donate"
 msgstr ""

@@ -1693,7 +1693,7 @@ return view.extend({
 		o.inputtitle = _("Open Website");
 		o.inputstyle = "apply";
 		o.onclick = function () {
-			window.open("https://pymumu.github.io/smartdns", '_blank');
+			window.open("https://smartdns.github.io/smartdns", '_blank');
 		};
 
 		o = s.option(form.Button, "report");
@@ -1701,7 +1701,7 @@ return view.extend({
 		o.inputtitle = _("Report bugs");
 		o.inputstyle = "apply";
 		o.onclick = function () {
-			window.open("https://github.com/pymumu/smartdns/issues", '_blank');
+			window.open("https://github.com/smartdns/smartdns/issues", '_blank');
 		};
 
 		o = s.option(form.Button, "Donate");
@@ -1709,7 +1709,7 @@ return view.extend({
 		o.inputtitle = _("Donate");
 		o.inputstyle = "apply";
 		o.onclick = function () {
-			window.open("https://pymumu.github.io/smartdns/#donate", '_blank');
+			window.open("https://smartdns.github.io/smartdns/#donate", '_blank');
 		};
 
 		return m.render();
